@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "nt-onelink-report-audit",
+  "version": "1.0.0",
+  "description": "QA audit for NT Onelink monthly reports: download the report and check it against the standard anomaly criteria."
+}
